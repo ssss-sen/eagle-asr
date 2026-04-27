@@ -1,0 +1,1 @@
+python eagle/conformer-eagle/eval-eagle.py --model_id conformer-eagle --ea-model-path model/conformer-eagle --base-model-path model/conformer/model.pt --bench_name test-clean

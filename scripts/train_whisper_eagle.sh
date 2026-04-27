@@ -1,0 +1,1 @@
+deepspeed eagle/whisper-eagle/whisper-train.py --deepspeed_config eagle/whisper-eagle/ds_config.json

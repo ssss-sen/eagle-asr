@@ -1,0 +1,1 @@
+python eagle/whisper-eagle/eval-baseline.py --model_id whisper-baseline --ea-model-path model/whisper-eagle --base-model-path model/whisper-large-v3 --bench_name test-clean

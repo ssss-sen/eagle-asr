@@ -1,0 +1,1 @@
+deepspeed eagle/conformer-eagle/conformer-train.py --deepspeed_config eagle/conformer-eagle/ds_config.json
